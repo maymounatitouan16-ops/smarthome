@@ -1,0 +1,18 @@
+// Code Smart Home Mis à jour
+const int capteurLumiere = A1;  // Ajusté selon ton câblage actuel
+const int capteurTemp = A1;     // Partagé pour la démo rapide
+const int ledEclairage = 9;     // Pin 9 (LED)
+const int moteurVentilo = 10;   // Pin 10 (Moteur)
+
+void setup() {
+  pinMode(ledEclairage, OUTPUT);
+  pinMode(moteurVentilo, OUTPUT);
+  Serial.begin(9600);
+}
+
+void loop() {
+  // Mode Démo Forcé pour que tout s'allume direct !
+  digitalWrite(ledEclairage, HIGH); // 
+  digitalWrite(moteurVentilo, HIGH); // 
+  delay(500);
+}
